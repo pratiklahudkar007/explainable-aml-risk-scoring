@@ -1,0 +1,10 @@
+test_deterministic (test_aml.AMLTests.test_deterministic) ... ok
+test_input_validation (test_aml.AMLTests.test_input_validation) ... ok
+test_no_account_overlap (test_aml.AMLTests.test_no_account_overlap) ... ok
+test_queue_is_ranked_and_redacted (test_aml.AMLTests.test_queue_is_ranked_and_redacted) ... ok
+test_review_capacity (test_aml.AMLTests.test_review_capacity) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.032s
+
+OK

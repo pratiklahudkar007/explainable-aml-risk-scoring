@@ -1,0 +1,11 @@
+# Python 3.11.x (PyCaret 3.3.2 does not support Python 3.12)
+pycaret==3.3.2
+numpy==1.26.4
+pandas==2.1.4
+scipy==1.11.4
+scikit-learn==1.4.2
+imbalanced-learn==0.12.4
+category-encoders==2.6.3
+pyod==2.0.5
+statsmodels==0.14.4
+six==1.17.0

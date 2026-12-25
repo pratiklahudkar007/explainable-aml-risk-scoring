@@ -1,0 +1,64 @@
+{
+  "engine": "pycaret",
+  "selection": {
+    "method": "PyCaret compare_models + tune_model",
+    "selected_estimator": "LogisticRegression",
+    "validation_AP_before_refit": 0.1606814769299722
+  },
+  "sample_size": 12000,
+  "development_rows": 9000,
+  "training_rows": 7200,
+  "validation_rows": 1800,
+  "holdout_rows": 3000,
+  "train_accounts": 900,
+  "validation_accounts": 225,
+  "holdout_accounts": 375,
+  "positive_count": 210,
+  "review_fraction": 0.05,
+  "holdout": {
+    "base_rate": {
+      "average_precision": 0.07,
+      "roc_auc": 0.5,
+      "review_capacity": 150,
+      "true_positives_at_capacity": 11,
+      "false_positives_at_capacity": 139,
+      "precision_at_capacity": 0.07333333333333333,
+      "recall_at_capacity": 0.05238095238095238,
+      "prevalence": 0.07,
+      "brier_score": 0.0651956049382716
+    },
+    "rule_based": {
+      "average_precision": 0.11792993763622567,
+      "roc_auc": 0.6504872845195426,
+      "review_capacity": 150,
+      "true_positives_at_capacity": 26,
+      "false_positives_at_capacity": 124,
+      "precision_at_capacity": 0.17333333333333334,
+      "recall_at_capacity": 0.12380952380952381,
+      "prevalence": 0.07,
+      "brier_score": null
+    },
+    "isolation_forest": {
+      "average_precision": 0.13215834269980778,
+      "roc_auc": 0.6470984809694488,
+      "review_capacity": 150,
+      "true_positives_at_capacity": 31,
+      "false_positives_at_capacity": 119,
+      "precision_at_capacity": 0.20666666666666667,
+      "recall_at_capacity": 0.14761904761904762,
+      "prevalence": 0.07,
+      "brier_score": null
+    },
+    "selected_classifier": {
+      "average_precision": 0.14441155294019342,
+      "roc_auc": 0.6734203789042499,
+      "review_capacity": 150,
+      "true_positives_at_capacity": 30,
+      "false_positives_at_capacity": 120,
+      "precision_at_capacity": 0.2,
+      "recall_at_capacity": 0.14285714285714285,
+      "prevalence": 0.07,
+      "brier_score": 0.22612952490987145
+    }
+  }
+}

@@ -1,0 +1,5 @@
+,Model,Accuracy,AUC,Recall,Prec.,F1,Kappa,MCC,Average Precision,TT (Sec)
+lr,Logistic Regression,0.9393,0.6769,0.0,0.0,0.0,-0.0003,-0.0015,0.1351,0.04
+gbc,Gradient Boosting Classifier,0.9369,0.6475,0.0096,0.1492,0.018,0.0113,0.0236,0.1181,0.8075
+rf,Random Forest Classifier,0.9394,0.6346,0.0045,0.1667,0.0088,0.0078,0.0243,0.1069,0.895
+dt,Decision Tree Classifier,0.8826,0.5242,0.1162,0.0981,0.1062,0.0439,0.0442,0.0655,0.0625
